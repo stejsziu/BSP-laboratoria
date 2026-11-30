@@ -1,6 +1,6 @@
 \documentclass[theme = light]{sprawozdanie}
 \usepackage{lipsum}
-\usepackage{enumitem}
+%\usepackage{enumitem}
 \usepackage{adjustbox}
 \usepackage{multirow}
 \usepackage{placeins} % gives \FloatBarrier
@@ -8,7 +8,13 @@
 \usepackage{booktabs}
 % Beamer presentation requires
 %\usepackage{colortbl}
+\usepackage{enumitem}
 
+\setlist[itemize]{
+    itemsep=2pt,
+    topsep=4pt,
+    parsep=0pt
+}
 
 % ****************************************
 %
@@ -17,15 +23,20 @@
 \title{Badanie dokładności pomiarów odbiorników systemu nawigacji satelitarnej}
 \class{Sprawozdanie z Laboratorium}
 \author{ }
-\deadline{17.11.2026}
+\deadline{30.11.2026}
 \instructor{dr inż. Sebastian Topczewski}
-% \instructor{dr inż. Tomasz Karolak}
+
 %
 %
 %
     % MAIN
 % ========================================
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{5pt}
+\setlength{\belowdisplayshortskip}{5pt}
 \begin{document}
+\raggedbottom
 \maketitle
 %
 \title{Dokładność nawigacji satelitarnej}
@@ -51,17 +62,17 @@
 \section{Cel ćwiczenia} \label{sec:podstawy}
     \input{rozdzialy/1.Cel}
 % ------------
-\section{Podstawy teoretyczne}
-    \input{rozdzialy/2.Podstawy_Teoretyczne}
 % ------------
 \section{Stanowisko pomiarowe}
     \input{rozdzialy/3.stanowisko}
 % ------------
-\newpage
 \section{Przebieg ćwiczenia}
     \input{rozdzialy/4.Przebieg_ćwiczenia}
 % ------------
-\section{Wyniki\label{sec:wyniki}}
+\section{Metodyka opracowania pomiarów}
+\input{rozdzialy/Metodyka_opracowania_pomiarow}
+% ------------
+\section{Wyniki pomiarów\label{sec:wyniki}}
     \input{rozdzialy/5.Wyniki}
 % ------------
 \newpage

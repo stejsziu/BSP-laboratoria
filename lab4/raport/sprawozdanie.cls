@@ -105,7 +105,7 @@
         %\noindent\includegraphics[width = 0.6\textwidth]{pliki/jp2.png}
     \fi
 \end{minipage}
-\vspace{50px}
+\vspace{30px}
 %
 % TITLE AND AUTHORS
 \begin{center}

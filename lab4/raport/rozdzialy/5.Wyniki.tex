@@ -1,1 +1,159 @@
-\lipsum[10-15]
+
+
+\subsection{Przebiegi współrzędnych geograficznych
+i wysokości}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[
+    width=0.9\textwidth,
+    height=0.65\textheight,
+    keepaspectratio
+]
+    {wykresy/wykres_wspolrzedne_czas.pdf}
+    \caption{Przebiegi współrzędnych geograficznych 
+    oraz wysokości w funkcji czasu}
+    \label{fig:wspolrzedne_czas}
+\end{figure}
+
+Największe zmiany długości geograficznej zaobserwowano
+dla odbiornika Garmin 12 XL podczas zimnego startu.
+W przypadku odbiornika NovAtel FlexPak podczas gorącego
+startu wystąpiły znaczne zmiany szerokości geograficznej
+w początkowej fazie pomiaru.
+
+Największe zmiany wskazywanej wysokości wystąpiły
+dla zimnego startu odbiornika Garmin 12 XL.
+W przypadku odbiornika NovAtel FlexPak pracującego
+ze wspomaganiem EGNOS zarejestrowano stosunkowo
+niewielkie zmiany współrzędnych geograficznych
+oraz wysokości w czasie pomiaru.
+
+\subsection{Analiza współczynników HDOP i VDOP}
+\akapit Współczynniki HDOP i VDOP określają wpływ geometrii
+rozmieszczenia satelitów na dokładność wyznaczania
+pozycji odpowiednio w płaszczyźnie poziomej
+i kierunku pionowym.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[
+        width=0.90\textwidth,
+        height=0.85\textheight,
+        keepaspectratio,
+        trim={0cm 1cm 1cm 1cm},
+        clip
+    ]{wykresy/wykres_dop_5pomiarow.pdf}
+    \caption{Przebiegi współczynników HDOP i VDOP
+    dla poszczególnych serii pomiarowych}
+    \label{fig:dop}
+\end{figure}
+
+Dla odbiornika Garmin 12 XL oraz odbiornika
+NovAtel FlexPak podczas zimnego startu
+zaobserwowano zmniejszanie się wartości
+współczynników HDOP i VDOP w czasie pomiaru.
+
+W trybie wspomagania EGNOS wartości obu
+współczynników pozostawały na względnie stałym
+poziomie przez większość czasu pomiaru.
+
+Dla gorącego startu odbiornika NovAtel FlexPak
+wystąpiły anomalnie wysokie wartości współczynników
+DOP, których wiarygodność wymaga weryfikacji
+na podstawie danych źródłowych.
+
+\subsection{Rozrzut wyznaczanej pozycji}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.80\textwidth]
+    {wykresy/wykres_rozrzut_2d.pdf}
+    \caption{Rozrzut wyznaczanej pozycji
+    w płaszczyźnie poziomej}
+    \label{fig:rozrzut}
+\end{figure}
+
+Jako wspólny punkt odniesienia dla wszystkich serii
+pomiarowych przyjęto rzeczywiste współrzędne anteny
+podane w instrukcji laboratoryjnej.
+
+Największy rozrzut położenia w kierunku
+wschód--zachód zaobserwowano dla zimnego startu
+odbiornika Garmin 12 XL. W przypadku gorącego
+startu odbiornika NovAtel FlexPak wystąpiły
+znaczne zmiany położenia w kierunku
+północ--południe.
+
+Najmniejszym rozrzutem pozycji charakteryzowała
+się seria pomiarowa wykonana z wykorzystaniem
+systemu wspomagania EGNOS.
+\new
+
+\subsection{Zestawienie błędów pomiarowych}
+
+\akapit W tabeli \ref{tab:bledy} przedstawiono parametry 
+statystyczne poziomego błędu położenia względem 
+rzeczywistej pozycji anteny.
+
+\begin{table}[H]
+    \centering
+    \caption{Parametry statystyczne poziomego błędu położenia}
+    \label{tab:bledy}
+    \small
+    \begin{tabular}{lrrrr}
+        \hline
+        Seria pomiarowa & $\bar{e}$ [m] & $e_{\min}$ [m]
+        & $e_{\max}$ [m] & $s_e$ [m] \\
+        \hline
+        Garmin -- zimny   & 5,90  & 1,04 & 13,21 & 3,02 \\
+        Garmin -- gorący  & 10,33 & 8,05 & 11,90 & 0,77 \\
+        NovAtel -- zimny  & 11,02 & 9,67 & 14,01 & 1,25 \\
+        NovAtel -- gorący & 11,03 & 9,52 & 23,35 & 2,75 \\
+        NovAtel -- EGNOS  & 10,45 & 8,74 & 13,40 & 1,07 \\
+        \hline
+    \end{tabular}
+\end{table}
+
+Najmniejszy średni błąd położenia uzyskano dla odbiornika
+Garmin 12 XL podczas zimnego startu (5,90 m).
+Największy chwilowy błąd położenia wystąpił podczas
+gorącego startu odbiornika NovAtel FlexPak (23,35 m).
+
+W serii pomiarowej ze wspomaganiem EGNOS uzyskano
+mniejszy średni błąd położenia oraz mniejsze odchylenie
+standardowe błędu w porównaniu z pozostałymi seriami
+pomiarowymi odbiornika NovAtel FlexPak.
+
+\subsection{Analiza pomiarów wysokości}
+
+W tabeli \ref{tab:wysokosc} zestawiono parametry
+statystyczne zarejestrowanych pomiarów wysokości.
+
+\begin{table}[H]
+    \centering
+    \caption{Parametry statystyczne pomiarów wysokości}
+    \label{tab:wysokosc}
+    \small
+    \begin{tabular}{lrrrr}
+        \hline
+        Seria pomiarowa & $\bar{H}$ [m] & $H_{\min}$ [m]
+        & $H_{\max}$ [m] & $s_H$ [m] \\
+        \hline
+        Garmin -- zimny   & 204,94 & 155,30 & 263,80 & 41,84 \\
+        Garmin -- gorący  & 138,62 & 126,80 & 145,10 & 4,73 \\
+        NovAtel -- zimny  & 134,17 & 121,51 & 138,44 & 4,31 \\
+        NovAtel -- gorący & 131,83 & 64,82  & 136,85 & 15,11 \\
+        NovAtel -- EGNOS  & 136,92 & 129,21 & 141,22 & 2,44 \\
+        \hline
+    \end{tabular}
+\end{table}
+
+Największą zmienność wskazań wysokości zaobserwowano
+dla odbiornika Garmin 12 XL podczas zimnego startu,
+dla którego odchylenie standardowe wyniosło 41,84 m.
+Najmniejszą zmienność uzyskano dla odbiornika NovAtel
+FlexPak pracującego w trybie EGNOS (2,44 m).
+
+Ze względu na brak referencyjnej wysokości anteny
+nie wyznaczono rzeczywistego błędu pomiaru wysokości.
